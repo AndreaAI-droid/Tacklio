@@ -1,0 +1,54 @@
+tacklo-ai-vue/
+├── index.html
+├── package.json
+├── vite.config.js
+├── .env.example
+├── src/
+│ ├── main.js
+│ ├── App.vue
+│ ├── assets/
+│ │ └── css/
+│ │ ├── light.css
+│ │ ├── main.css
+│ │ ├── components/
+│ │ │ ├── modal.css
+│ │ │ ├── task-card.css
+│ │ │ └── calendar.css
+│ ├── components/
+│ │ ├── Sidebar.vue
+│ │ ├── MainHeader.vue
+│ │ ├── TaskCard.vue
+│ │ ├── MemberList.vue
+│ │ ├── CalendarView.vue
+│ │ ├── ConsoleModal.vue
+│ │ ├── ProjectModal.vue
+│ │ └── TaskFormModal.vue
+│ ├── views/
+│ │ ├── LoginView.vue
+│ │ └── DashboardView.vue
+│ ├── stores/
+│ │ ├── authStore.js
+│ │ ├── projectStore.js
+│ │ └── taskStore.js
+│ ├── services/
+│ │ ├── supabaseClient.js
+│ │ ├── authService.js
+│ │ ├── projectService.js
+│ │ ├── taskService.js
+│ │ └── calendarService.js
+│ ├── commands/
+│ │ ├── CommandRegistry.js
+│ │ ├── helpCommand.js
+│ │ ├── projectCommand.js
+│ │ ├── taskCommand.js
+│ │ ├── memberCommand.js
+│ │ ├── calendarCommand.js
+│ │ └── exportCommand.js
+│ ├── utils/
+│ │ ├── helpers.js
+│ │ └── validators.js
+│ └── composables/
+│ └── useToast.js
+├── supabase/
+│ └── schema.sql (esquema de la base de datos)
+└── README.md
